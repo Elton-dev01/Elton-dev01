@@ -1,10 +1,10 @@
 # Elton Santos
 
-**Arquitetura, infraestrutura e desenvolvimento de software**
+**Desenvolvimento e infraestrutura · Em busca de estágio ou oportunidade júnior**
 
-Sou estudante de Análise e Desenvolvimento de Sistemas no IFPE Campus Paulista e tenho formação técnica em Telecomunicações. Minha experiência profissional em telecomunicações se conecta ao interesse por redes, operação de sistemas e desenvolvimento de aplicações.
+Sou estudante de Análise e Desenvolvimento de Sistemas no IFPE Campus Paulista, com formação técnica e experiência profissional em Telecomunicações. Desenvolvo projetos que conectam aplicações, redes e ambientes de execução.
 
-Nos projetos acadêmicos, trabalho na integração entre interface, API, banco de dados e ambiente de execução. Busco oportunidades de estágio ou início de carreira em desenvolvimento, infraestrutura, redes e suporte.
+Busco estágio ou oportunidade júnior em desenvolvimento e infraestrutura. Nos projetos acadêmicos, atuo na integração entre interface, API e banco de dados, na configuração dos ambientes e no diagnóstico de falhas. Abaixo estão exemplos dessas entregas, com referências ao código e às minhas contribuições.
 
 ## Projetos em destaque
 
