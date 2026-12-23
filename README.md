@@ -14,6 +14,8 @@ Estudante de Análise e Desenvolvimento de Sistemas no IFPE (Campus Paulista), c
 | --- | --- | --- | --- |
 | TypeScript, Node.js, NestJS, Express, Python, FastAPI | PostgreSQL, Redis, SQL | React, JavaScript, HTML, CSS | Docker, Linux, Nginx, GitHub Actions, Prometheus, Grafana, OpenTelemetry, Zabbix |
 
+**Também:** Java 21, POO e Swing (aplicações desktop).
+
 ## Projetos em destaque
 
 | Projeto | Minha contribuição | Evidências |
@@ -39,6 +41,9 @@ Os projetos de equipe mantêm os créditos dos integrantes. Os READMEs distingue
 - **Manutenção Predial:** inventário de 32 alterações diretas e seis merges no recorte documentado; validação do fluxo de OCR com uma nota fiscal fictícia.
 - **TEIA:** estudo de caso sobre completude das respostas de RAG, consulta estruturada das ofertas e diagnóstico de latência da fila e do modelo. Ensaio local com três usuários virtuais e 18 verificações bem-sucedidas; não é uma medição de capacidade em produção.
 - **CDN Demo:** [pipeline de integração aprovado](https://github.com/Elton-dev01/cdn-demo/actions/runs/51408575435): nove requisições HTTP 200 e seis validações MISS/HIT; medianas de TTFB registradas em um laboratório controlado, sem extrapolação para produção.
+
+- **Julius Finance:** [build Java 21 aprovado](https://github.com/Elton-dev01/Projeto-LPOO/actions/runs/51410485542), com verificação de empacotamento dos recursos gráficos; não houve teste funcional da interface.
+- **Omar 404:** [evolução em revisão](https://github.com/Elton-dev01/omar-404/pull/1) com assistência de IA; [pipeline aprovado](https://github.com/Elton-dev01/omar-404/actions/runs/51409213858) com três testes unitários, cinco integrações de eventos e build do frontend, ainda sem merge ou deploy.
 
 ## Da rede à aplicação
 
