@@ -38,7 +38,7 @@ Os projetos de equipe mantêm os créditos dos integrantes. Os READMEs distingue
 
 - **Manutenção Predial:** inventário de 32 alterações diretas e seis merges no recorte documentado; validação do fluxo de OCR com uma nota fiscal fictícia.
 - **TEIA:** estudo de caso sobre completude das respostas de RAG, consulta estruturada das ofertas e diagnóstico de latência da fila e do modelo. Ensaio local com três usuários virtuais e 18 verificações bem-sucedidas; não é uma medição de capacidade em produção.
-- **CDN Demo:** comparação reproduzível de acesso direto, cache MISS e HIT, com atraso de rede configurável; as medições de desempenho ainda precisam ser executadas e registradas.
+- **CDN Demo:** [pipeline de integração aprovado](https://github.com/Elton-dev01/cdn-demo/actions/runs/51408575435): nove requisições HTTP 200 e seis validações MISS/HIT; medianas de TTFB registradas em um laboratório controlado, sem extrapolação para produção.
 
 ## Da rede à aplicação
 
