@@ -28,6 +28,15 @@ Estudante de Análise e Desenvolvimento de Sistemas no IFPE (Campus Paulista), c
 
 Os projetos de equipe mantêm os créditos dos integrantes. Os READMEs distinguem minhas implementações, integrações e contribuições coletivas, com referências ao histórico Git.
 
+## Evidências visuais
+
+| TEIA · Assistente RAG | CDN Demo · Teste de latência |
+| :---: | :---: |
+| [![Demonstração do chat TEIA](https://raw.githubusercontent.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-/ce02dc0a786e226ab7ca30ab4269665a606e5a66/docs/portfolio/teia-demonstracao.jpg)](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-) | [![Latência mediana registrada no CI](https://raw.githubusercontent.com/Elton-dev01/cdn-demo/9ac985fc36c3ebe29178d7fa329b1766bfff7e71/docs/portfolio/benchmark-latencia.png)](https://github.com/Elton-dev01/cdn-demo) |
+| [Vídeo e arquitetura](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-) | [Benchmark e código](https://github.com/Elton-dev01/cdn-demo) |
+
+As prévias vêm da gravação existente do TEIA e dos resultados medidos no laboratório CDN, não de telas simuladas.
+
 ## Experiência técnica demonstrada
 
 - **Backend:** APIs HTTP, autenticação, controle de acesso, integração com PostgreSQL e processamento assíncrono.
