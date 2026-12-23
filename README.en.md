@@ -12,6 +12,8 @@ I am pursuing a degree in Systems Analysis and Development at IFPE (Paulista Cam
 | --- | --- | --- | --- |
 | TypeScript, Node.js, NestJS, Express, Python, FastAPI | PostgreSQL, Redis, SQL | React, JavaScript, HTML, CSS | Docker, Linux, Nginx, GitHub Actions, Prometheus, Grafana, OpenTelemetry, Zabbix |
 
+**Also:** Java 21, object-oriented programming and Swing (desktop applications).
+
 ## Selected projects
 
 | Project | My contribution | Evidence |
@@ -29,6 +31,9 @@ Team projects retain their original credits. The repositories distinguish my own
 - **Building Maintenance:** documented 32 direct changes and six merges within the audited delivery; validated an OCR flow using a fictitious invoice.
 - **TEIA:** addressed incomplete RAG results for structured queries; instrumented queue and inference latency. A documented local test with three virtual users passed all 18 checks (not a production capacity benchmark).
 - **CDN:** [passing integration pipeline](https://github.com/Elton-dev01/cdn-demo/actions/runs/51408575435): nine HTTP 200 requests and six validated MISS/HIT responses; median TTFB measured in a controlled lab, not a production benchmark.
+
+- **Julius Finance:** [passing Java 21 build](https://github.com/Elton-dev01/Projeto-LPOO/actions/runs/51410485542) verified compiled classes and packaged graphical resources; GUI behavior was not tested.
+- **Omar 404:** [AI-assisted improvement under review](https://github.com/Elton-dev01/omar-404/pull/1); [passing regression pipeline](https://github.com/Elton-dev01/omar-404/actions/runs/51409213858) with three unit tests, five event integration tests and a frontend build; not merged or deployed.
 
 ## Contact
 
