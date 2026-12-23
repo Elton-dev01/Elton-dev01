@@ -18,7 +18,7 @@ Estudante de Análise e Desenvolvimento de Sistemas no IFPE (Campus Paulista), c
 
 ## Projeto de estudo em evolução
 
-[**NetOps Desk — gestão de incidentes de rede**](https://github.com/Elton-dev01/Elton-dev01/tree/portfolio/netops-desk): protótipo criado com assistência de IA para estudo e evolução, conectando telecomunicações ao backend Java. API REST, PostgreSQL, Spring Security, trilha de auditoria, concorrência otimista, dashboard JavaScript e Docker. [Primeira validação](https://github.com/Elton-dev01/Elton-dev01/actions/runs/51431453555): sete testes de integração aprovados e imagem Docker construída. A versão está em branch isolada, sem publicação em produção.
+[**NetOps Desk — gestão de incidentes de rede**](https://github.com/Elton-dev01/Elton-dev01/tree/portfolio/netops-desk): protótipo criado com assistência de IA para estudo e evolução, conectando telecomunicações ao backend Java. API REST, PostgreSQL, Spring Security, trilha de auditoria, concorrência otimista, dashboard JavaScript e Docker. [Validação completa em CI](https://github.com/Elton-dev01/Elton-dev01/actions/runs/51432556102): sete testes de integração com PostgreSQL, build Docker e smoke test no Chromium (login, criação, transição, histórico e perfil leitor). Captura real disponível nos artefatos do pipeline. A versão está em branch isolada, sem publicação em produção.
 
 ## Projetos em destaque
 
