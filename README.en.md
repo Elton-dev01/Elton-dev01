@@ -28,7 +28,7 @@ Team projects retain their original credits. The repositories distinguish my own
 
 - **Building Maintenance:** documented 32 direct changes and six merges within the audited delivery; validated an OCR flow using a fictitious invoice.
 - **TEIA:** addressed incomplete RAG results for structured queries; instrumented queue and inference latency. A documented local test with three virtual users passed all 18 checks (not a production capacity benchmark).
-- **CDN:** designed a repeatable experiment for direct-origin, MISS and HIT requests; performance measurements remain to be collected.
+- **CDN:** [passing integration pipeline](https://github.com/Elton-dev01/cdn-demo/actions/runs/51408575435): nine HTTP 200 requests and six validated MISS/HIT responses; median TTFB measured in a controlled lab, not a production benchmark.
 
 ## Contact
 
