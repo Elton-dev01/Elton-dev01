@@ -14,11 +14,15 @@ I am pursuing a degree in Systems Analysis and Development at IFPE (Paulista Cam
 
 **Also:** Java 21, object-oriented programming and Swing (desktop applications).
 
+## Study project in development
+
+[**NetOps Desk — network incident management**](https://github.com/Elton-dev01/Elton-dev01/tree/portfolio/netops-desk): an AI-assisted study prototype connecting telecommunications and Java backend engineering. REST API, PostgreSQL, Spring Security, audit timeline, optimistic concurrency control, JavaScript dashboard and Docker. [Initial validation](https://github.com/Elton-dev01/Elton-dev01/actions/runs/51431453555): seven integration tests passed and Docker image built. The project is in an isolated branch, not deployed to production.
+
 ## Selected projects
 
 | Project | My contribution | Evidence |
 | --- | --- | --- |
-| [Building Maintenance Platform](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web) | Server-side sessions, separate finance process, persistent OCR queue and Python worker, Docker Compose, deployment and structured logs. | [Architecture](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web/blob/main/docs/arquitetura/README.md) · [Commit-by-commit contributions](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web/blob/main/docs/arquitetura/CONTRIBUICOES.md) |
+| [Building Maintenance Platform](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web) | Server-side sessions, separate finance process, persistent OCR queue and Python worker, Docker Compose, deployment and structured logs. | [Architecture](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web/blob/main/docs/arquitetura/README.md) · [Commit-by-commit contributions](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web/blob/main/docs/arquitetura/CONTRIBUICOES.md) · [API guide](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web/blob/main/docs/arquitetura/API.md) |
 | [IFPE RAG Assistant (TEIA)](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-) | Conversational agent, structured queries, authenticated queue and local inference worker, metrics and distributed traces. | [Technical guide](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-/blob/codex/evolucao-assistente/GUIA-TECNICO.md) · [Video demo](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-/blob/codex/evolucao-assistente/docs/demonstracao.mp4) |
 | [CDN Demo](https://github.com/Elton-dev01/cdn-demo) | Video caching lab with Nginx, Docker and MikroTik; simulated network latency and a reproducible procedure for comparing cache hits and misses. | [Lab documentation](https://github.com/Elton-dev01/cdn-demo#readme) |
 | [Omar 404](https://github.com/Elton-dev01/omar-404) | React interfaces, REST API integration, SQL fixes and real-time event integration with Redis Pub/Sub and Socket.IO. | [Contribution history](https://github.com/Elton-dev01/omar-404#readme) |
