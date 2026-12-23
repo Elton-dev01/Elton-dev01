@@ -16,11 +16,15 @@ Estudante de Análise e Desenvolvimento de Sistemas no IFPE (Campus Paulista), c
 
 **Também:** Java 21, POO e Swing (aplicações desktop).
 
+## Projeto de estudo em evolução
+
+[**NetOps Desk — gestão de incidentes de rede**](https://github.com/Elton-dev01/Elton-dev01/tree/portfolio/netops-desk): protótipo criado com assistência de IA para estudo e evolução, conectando telecomunicações ao backend Java. API REST, PostgreSQL, Spring Security, trilha de auditoria, concorrência otimista, dashboard JavaScript e Docker. [Primeira validação](https://github.com/Elton-dev01/Elton-dev01/actions/runs/51431453555): sete testes de integração aprovados e imagem Docker construída. A versão está em branch isolada, sem publicação em produção.
+
 ## Projetos em destaque
 
 | Projeto | Minha contribuição | Evidências |
 | --- | --- | --- |
-| [Gestão de Manutenção Predial](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web) | Sessões no servidor, separação executável do Financeiro, fila persistente e worker PaddleOCR, Docker Compose, deploy e logs estruturados. **NestJS · TypeScript · PostgreSQL · Python** | [Arquitetura](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web/blob/main/docs/arquitetura/README.md) · [Contribuições](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web/blob/main/docs/arquitetura/CONTRIBUICOES.md) |
+| [Gestão de Manutenção Predial](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web) | Sessões no servidor, separação executável do Financeiro, fila persistente e worker PaddleOCR, Docker Compose, deploy e logs estruturados. **NestJS · TypeScript · PostgreSQL · Python** | [Arquitetura](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web/blob/main/docs/arquitetura/README.md) · [Contribuições](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web/blob/main/docs/arquitetura/CONTRIBUICOES.md) · [Guia da API](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web/blob/main/docs/arquitetura/API.md) |
 | [TEIA — Assistente de Regulamentos do IFPE](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-) | Agente conversacional, consultas estruturadas, fila autenticada e worker local com Ollama; instrumentação da API, fila e worker. **Python · FastAPI · RAG · Prometheus · Grafana · OpenTelemetry** | [Guia técnico](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-/blob/codex/evolucao-assistente/GUIA-TECNICO.md) · [Demonstração](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-/blob/codex/evolucao-assistente/docs/demonstracao.mp4) |
 | [CDN Demo](https://github.com/Elton-dev01/cdn-demo) | Laboratório de origem e cache de vídeo, simulação de latência e análise de MISS/HIT em uma rede de demonstração. **Nginx · Docker Compose · Linux · MikroTik · tc/netem** | [Experimento e reprodução](https://github.com/Elton-dev01/cdn-demo#readme) |
 | [Omar 404](https://github.com/Elton-dev01/omar-404) | Interfaces React, integração de cadastros com a API, correções SQL e comunicação em tempo real. **React · Express · PostgreSQL · Redis · Socket.IO** | [Contribuições e arquitetura](https://github.com/Elton-dev01/omar-404#readme) |
