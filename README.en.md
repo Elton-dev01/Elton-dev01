@@ -1,0 +1,37 @@
+# Elton Santos
+
+**Aspiring Backend & Full Stack Developer | Software architecture and infrastructure**
+
+I am pursuing a degree in Systems Analysis and Development at IFPE (Paulista Campus), with technical training and professional experience in telecommunications. I focus on building and integrating APIs, databases and web applications, with an interest in reliability, security and observability.
+
+**Open to internships and junior opportunities** · Recife, Brazil · [LinkedIn](https://www.linkedin.com/in/elton-santos-76a287270/) · [Português](README.md)
+
+## Technical stack
+
+| Backend | Data | Frontend | Infrastructure and quality |
+| --- | --- | --- | --- |
+| TypeScript, Node.js, NestJS, Express, Python, FastAPI | PostgreSQL, Redis, SQL | React, JavaScript, HTML, CSS | Docker, Linux, Nginx, GitHub Actions, Prometheus, Grafana, OpenTelemetry, Zabbix |
+
+## Selected projects
+
+| Project | My contribution | Evidence |
+| --- | --- | --- |
+| [Building Maintenance Platform](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web) | Server-side sessions, separate finance process, persistent OCR queue and Python worker, Docker Compose, deployment and structured logs. | [Architecture](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web/blob/main/docs/arquitetura/README.md) · [Commit-by-commit contributions](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web/blob/main/docs/arquitetura/CONTRIBUICOES.md) |
+| [IFPE RAG Assistant (TEIA)](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-) | Conversational agent, structured queries, authenticated queue and local inference worker, metrics and distributed traces. | [Technical guide](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-/blob/codex/evolucao-assistente/GUIA-TECNICO.md) · [Video demo](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-/blob/codex/evolucao-assistente/docs/demonstracao.mp4) |
+| [CDN Demo](https://github.com/Elton-dev01/cdn-demo) | Video caching lab with Nginx, Docker and MikroTik; simulated network latency and a reproducible procedure for comparing cache hits and misses. | [Lab documentation](https://github.com/Elton-dev01/cdn-demo#readme) |
+| [Omar 404](https://github.com/Elton-dev01/omar-404) | React interfaces, REST API integration, SQL fixes and real-time event integration with Redis Pub/Sub and Socket.IO. | [Contribution history](https://github.com/Elton-dev01/omar-404#readme) |
+| [Julius Finance](https://github.com/Elton-dev01/Projeto-LPOO) | Java Swing login, registration and password recovery interfaces. | [Contribution history](https://github.com/Elton-dev01/Projeto-LPOO#readme) |
+
+Team projects retain their original credits. The repositories distinguish my own implementations, integration work and team contributions, with links to the Git history. Detailed project documentation is primarily in Portuguese.
+
+## Engineering evidence
+
+- **Building Maintenance:** documented 32 direct changes and six merges within the audited delivery; validated an OCR flow using a fictitious invoice.
+- **TEIA:** addressed incomplete RAG results for structured queries; instrumented queue and inference latency. A documented local test with three virtual users passed all 18 checks (not a production capacity benchmark).
+- **CDN:** designed a repeatable experiment for direct-origin, MISS and HIT requests; performance measurements remain to be collected.
+
+## Contact
+
+I bring a networking perspective to application development, from infrastructure and request routing to API design and data persistence. I value reproducible environments, clear documentation and testable engineering decisions.
+
+[LinkedIn](https://www.linkedin.com/in/elton-santos-76a287270/)
