@@ -58,7 +58,7 @@ O servidor identifica o autor pela sessão, não por campos enviados pelo client
 
 ## Qualidade e operação
 
-O pipeline executa Maven verify com PostgreSQL descartável, verifica a sintaxe JavaScript, valida o Compose, constrói a imagem, inicia o ambiente e executa um smoke test no Chromium com login real, criação, transição, histórico e perfil leitor. Os testes cobrem acesso anônimo, perfil leitor, CSRF, validação, transições, auditoria e versão desatualizada. O status real do pipeline deve ser verificado antes de afirmar aprovação.
+O pipeline executa Maven verify com PostgreSQL descartável, verifica a sintaxe JavaScript, valida o Compose, constrói a imagem, inicia o ambiente e executa um smoke test no Chromium com login real, criação, transição, histórico e perfil leitor. Os testes cobrem acesso anônimo, perfil leitor, CSRF, validação, transições, auditoria e versão desatualizada. [Execução validada em CI](https://github.com/Elton-dev01/Elton-dev01/actions/runs/51432556102): sete testes, zero falhas, build Docker, smoke test Chromium e captura real disponível no artefato netops-browser. O ambiente foi temporário e não corresponde a uma implantação em produção.
 
 - /actuator/health: status básico sem detalhes.
 - /actuator/prometheus: acesso de operador; métricas de HTTP e contador de solicitações de transição por novo estado.
