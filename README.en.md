@@ -26,6 +26,15 @@ I am pursuing a degree in Systems Analysis and Development at IFPE (Paulista Cam
 
 Team projects retain their original credits. The repositories distinguish my own implementations, integration work and team contributions, with links to the Git history. Detailed project documentation is primarily in Portuguese.
 
+## Visual evidence
+
+| TEIA · RAG assistant | CDN Demo · Latency test |
+| :---: | :---: |
+| [![TEIA chat demonstration](https://raw.githubusercontent.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-/ce02dc0a786e226ab7ca30ab4269665a606e5a66/docs/portfolio/teia-demonstracao.jpg)](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-) | [![Median latency measured in CI](https://raw.githubusercontent.com/Elton-dev01/cdn-demo/9ac985fc36c3ebe29178d7fa329b1766bfff7e71/docs/portfolio/benchmark-latencia.png)](https://github.com/Elton-dev01/cdn-demo) |
+| [Video and architecture](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-) | [Benchmark and code](https://github.com/Elton-dev01/cdn-demo) |
+
+The previews show a frame from the existing TEIA recording and measured results from the controlled CDN lab, not simulated screens.
+
 ## Engineering evidence
 
 - **Building Maintenance:** documented 32 direct changes and six merges within the audited delivery; validated an OCR flow using a fictitious invoice.
