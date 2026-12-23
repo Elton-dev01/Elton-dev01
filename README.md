@@ -1,61 +1,79 @@
-# Elton Santos
+# NetOps Desk — Gestão de incidentes de rede
 
-**Desenvolvedor Backend Júnior em formação | Full Stack · Redes e infraestrutura**
+Projeto de estudo de backend e full stack, proposto para conectar a experiência de Elton Santos em telecomunicações à engenharia de software. Esta primeira versão foi construída com assistência de IA para estudo, revisão e evolução pelo titular do portfólio; não é um sistema profissional já implantado.
 
-Estudante de Análise e Desenvolvimento de Sistemas no IFPE (Campus Paulista), com formação técnica e experiência profissional em Telecomunicações. Meu foco é desenvolver e integrar APIs, bancos de dados e aplicações web, com atenção à arquitetura, segurança, operação e observabilidade.
+**Java 21 · Spring Boot 4.1 · PostgreSQL · Flyway · Spring Security · Docker Compose · JUnit · JavaScript**
 
-**Em busca de estágio ou oportunidade júnior** · Recife, PE, Brasil · [LinkedIn](https://www.linkedin.com/in/elton-santos-76a287270/)
+## Funcionalidades
 
-[Read in English](README.en.md)
+- Autenticação por sessão com dois perfis: operador registra e atualiza; visualizador apenas consulta.
+- Registro de incidentes por local, descrição e severidade.
+- Estados OPEN → INVESTIGATING → RESOLVED → OPEN, com validação no servidor.
+- Histórico com autor, nota, horário e transição persistidos.
+- Controle otimista de concorrência: a versão desatualizada recebe HTTP 409.
+- Dashboard web responsivo, paginação, API JSON, health check e métricas Prometheus.
 
-## Stack tecnológica
+## Arquitetura
 
-| Backend | Dados | Frontend | Infraestrutura e qualidade |
+```mermaid
+flowchart LR
+  B["Navegador / JavaScript"] -->|"Sessão + CSRF"| C["REST Controller"]
+  C --> S["Incident Service / transação"]
+  S --> J["JdbcClient / SQL parametrizado"]
+  J --> P[("PostgreSQL")]
+  S --> M["Micrometer"]
+  M --> A["Actuator"]
+```
+
+As mudanças de estado e os eventos de histórico pertencem à mesma transação. A atualização usa a versão do registro na cláusula WHERE para rejeitar edições concorrentes. O banco impõe integridade referencial e estados válidos. Flyway aplica a migração inicial.
+
+## Executar localmente
+
+Pré-requisito: Docker com Compose. Copie .env.example para .env e preencha três senhas distintas e longas (operador e visualizador: mínimo de 12 caracteres). Não compartilhe nem versione .env.
+
+```bash
+cp .env.example .env
+# Edite .env antes de continuar.
+docker compose up --build -d
+docker compose logs -f app
+```
+
+Acesse http://localhost:8080. Os nomes de usuário são operator e viewer. O dashboard não inclui dados iniciais: crie ocorrências fictícias como operador. O ambiente escuta apenas em loopback; não publique diretamente na internet.
+
+## API REST
+
+A autenticação da interface usa sessão e o endpoint /api/session fornece o token CSRF para as mutações. A documentação abaixo presume cliente autenticado.
+
+| Método | Rota | Perfil | Resposta |
 | --- | --- | --- | --- |
-| TypeScript, Node.js, NestJS, Express, Python, FastAPI | PostgreSQL, Redis, SQL | React, JavaScript, HTML, CSS | Docker, Linux, Nginx, GitHub Actions, Prometheus, Grafana, OpenTelemetry, Zabbix |
+| GET | /api/incidents?page=0 | Ambos | 200, até 50 registros |
+| GET | /api/incidents/{id} | Ambos | 200 / 404 |
+| POST | /api/incidents | Operador | 201 / 400 |
+| PATCH | /api/incidents/{id}/status | Operador | 200 / 400 / 404 / 409 |
+| GET | /api/incidents/{id}/timeline | Ambos | 200 / 404 |
 
-**Também:** Java 21, POO e Swing (aplicações desktop).
+Exemplo de registro: `{"title":"Intermitência no enlace","site":"POP fictício","severity":"HIGH"}`.
+Exemplo de transição: `{"status":"INVESTIGATING","version":0,"note":"Verificação iniciada"}`.
+O servidor identifica o autor pela sessão, não por campos enviados pelo cliente.
 
-## Projetos em destaque
+## Qualidade e operação
 
-| Projeto | Minha contribuição | Evidências |
-| --- | --- | --- |
-| [Gestão de Manutenção Predial](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web) | Sessões no servidor, separação executável do Financeiro, fila persistente e worker PaddleOCR, Docker Compose, deploy e logs estruturados. **NestJS · TypeScript · PostgreSQL · Python** | [Arquitetura](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web/blob/main/docs/arquitetura/README.md) · [Contribuições](https://github.com/Elton-dev01/Projeto-Desenvolvimento-Web/blob/main/docs/arquitetura/CONTRIBUICOES.md) |
-| [TEIA — Assistente de Regulamentos do IFPE](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-) | Agente conversacional, consultas estruturadas, fila autenticada e worker local com Ollama; instrumentação da API, fila e worker. **Python · FastAPI · RAG · Prometheus · Grafana · OpenTelemetry** | [Guia técnico](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-/blob/codex/evolucao-assistente/GUIA-TECNICO.md) · [Demonstração](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-/blob/codex/evolucao-assistente/docs/demonstracao.mp4) |
-| [CDN Demo](https://github.com/Elton-dev01/cdn-demo) | Laboratório de origem e cache de vídeo, simulação de latência e análise de MISS/HIT em uma rede de demonstração. **Nginx · Docker Compose · Linux · MikroTik · tc/netem** | [Experimento e reprodução](https://github.com/Elton-dev01/cdn-demo#readme) |
-| [Omar 404](https://github.com/Elton-dev01/omar-404) | Interfaces React, integração de cadastros com a API, correções SQL e comunicação em tempo real. **React · Express · PostgreSQL · Redis · Socket.IO** | [Contribuições e arquitetura](https://github.com/Elton-dev01/omar-404#readme) |
-| [Julius Finance](https://github.com/Elton-dev01/Projeto-LPOO) | Construção e refinamento das telas de login, cadastro e recuperação de senha. **Java · Swing · AWT · SQLite** | [Contribuições de interface](https://github.com/Elton-dev01/Projeto-LPOO#readme) |
+O pipeline executa Maven verify com PostgreSQL descartável, verifica a sintaxe JavaScript, valida o Compose e compila a imagem Docker. Os testes cobrem acesso anônimo, perfil leitor, CSRF, validação, transições, auditoria e versão desatualizada. O status real do pipeline deve ser verificado antes de afirmar aprovação.
 
-Os projetos de equipe mantêm os créditos dos integrantes. Os READMEs distinguem minhas implementações, integrações e contribuições coletivas, com referências ao histórico Git.
+- /actuator/health: status básico sem detalhes.
+- /actuator/prometheus: acesso de operador; métricas de HTTP e contador de solicitações de transição por novo estado.
+- Credenciais externas ao Git, sessão HttpOnly e proteção CSRF ativa.
 
-## Evidências visuais
+## Limites e próximos passos
 
-| TEIA · Assistente RAG | CDN Demo · Teste de latência |
-| :---: | :---: |
-| [![Demonstração do chat TEIA](https://raw.githubusercontent.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-/ce02dc0a786e226ab7ca30ab4269665a606e5a66/docs/portfolio/teia-demonstracao.jpg)](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-) | [![Latência mediana registrada no CI](https://raw.githubusercontent.com/Elton-dev01/cdn-demo/9ac985fc36c3ebe29178d7fa329b1766bfff7e71/docs/portfolio/benchmark-latencia.png)](https://github.com/Elton-dev01/cdn-demo) |
-| [Vídeo e arquitetura](https://github.com/Elton-dev01/Projeto-TEIA--Assistente-de-Regulamentos-do-IFPE-) | [Benchmark e código](https://github.com/Elton-dev01/cdn-demo) |
+Aplicação de laboratório local: usuários fixos via variáveis de ambiente, nenhuma integração real de monitoramento, sem SLA, notificações ou autenticação corporativa. Para implantação pública seria necessário TLS, configuração de cookies seguros, gestão persistente de identidades e segredos, limitação de tentativas, revisão de segurança e testes ponta a ponta. A métrica de transições conta solicitações processadas, não substitui o histórico transacional. O frontend usa JavaScript sem framework; React é uma evolução possível.
 
-As prévias vêm da gravação existente do TEIA e dos resultados medidos no laboratório CDN, não de telas simuladas.
+## Roteiro de estudo
 
-## Experiência técnica demonstrada
+1. Explique a diferença entre Controller, Service e SQL parametrizado.
+2. Execute os testes e reproduza uma transição fora de ordem.
+3. Reproduza duas alterações com a mesma versão; explique a resposta 409.
+4. Compare a interface de operador e de visualizador; investigue a proteção CSRF.
+5. Acrescente uma funcionalidade própria, teste-a e registre o motivo da decisão em uma PR.
 
-- **Backend:** APIs HTTP, autenticação, controle de acesso, integração com PostgreSQL e processamento assíncrono.
-- **Arquitetura:** comunicação entre processos, análise de dependências entre domínios e integração de workers remotos.
-- **Infraestrutura:** conteinerização, proxy reverso, cache HTTP, redes e publicação de aplicações.
-- **Observabilidade:** health checks, logs estruturados, métricas e rastreamento distribuído.
-- **Qualidade:** testes de regressão e integração, pipelines de CI e documentação reproduzível.
-
-## Evidências e resultados
-
-- **Manutenção Predial:** inventário de 32 alterações diretas e seis merges no recorte documentado; validação do fluxo de OCR com uma nota fiscal fictícia.
-- **TEIA:** estudo de caso sobre completude das respostas de RAG, consulta estruturada das ofertas e diagnóstico de latência da fila e do modelo. Ensaio local com três usuários virtuais e 18 verificações bem-sucedidas; não é uma medição de capacidade em produção.
-- **CDN Demo:** [pipeline de integração aprovado](https://github.com/Elton-dev01/cdn-demo/actions/runs/51408575435): nove requisições HTTP 200 e seis validações MISS/HIT; medianas de TTFB registradas em um laboratório controlado, sem extrapolação para produção.
-
-- **Julius Finance:** [evolução assistida por IA integrada à main](https://github.com/Elton-dev01/Projeto-LPOO/pull/1): autenticação local revisada, hashing de senhas, isolamento de operações e banco SQLite descartável. [Sete testes aprovados](https://github.com/Elton-dev01/Projeto-LPOO/actions/runs/51428891570) e [build pós-merge aprovado](https://github.com/Elton-dev01/Projeto-LPOO/actions/runs/51429289606). Sem validação ponta a ponta da interface ou SMTP real.
-- **Omar 404:** [evolução em revisão](https://github.com/Elton-dev01/omar-404/pull/1) com assistência de IA; [pipeline aprovado](https://github.com/Elton-dev01/omar-404/actions/runs/51409213858) com três testes unitários, cinco integrações de eventos e build do frontend, ainda sem merge ou deploy.
-
-## Da rede à aplicação
-
-Minha experiência em telecomunicações complementa minha formação em software: procuro entender o caminho completo da requisição, da rede e do ambiente de execução até a API, a persistência e a interface. Valorizo soluções que possam ser explicadas, testadas e reproduzidas.
-
-**Contato:** [linkedin.com/in/elton-santos-76a287270](https://www.linkedin.com/in/elton-santos-76a287270/)
+[Perfil de Elton](https://github.com/Elton-dev01) · Projeto provisório em branch isolada, a migrar para repositório próprio.

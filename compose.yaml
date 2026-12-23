@@ -1,0 +1,29 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: netops
+      POSTGRES_USER: netops
+      POSTGRES_PASSWORD: ${NETOPS_DB_PASSWORD:?Set database password}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U netops -d netops"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  app:
+    build: .
+    environment:
+      NETOPS_DB_URL: jdbc:postgresql://db:5432/netops
+      NETOPS_DB_USER: netops
+      NETOPS_DB_PASSWORD: ${NETOPS_DB_PASSWORD:?Set database password}
+      NETOPS_OPERATOR_PASSWORD: ${NETOPS_OPERATOR_PASSWORD:?Set operator password}
+      NETOPS_VIEWER_PASSWORD: ${NETOPS_VIEWER_PASSWORD:?Set viewer password}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8080:8080"
+volumes:
+  pgdata:

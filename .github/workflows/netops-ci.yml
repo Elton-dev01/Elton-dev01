@@ -1,0 +1,36 @@
+name: NetOps integration
+on:
+  push:
+    branches: ['portfolio/netops-desk']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: netops
+          POSTGRES_DB: netops
+          POSTGRES_PASSWORD: disposable-ci-postgres
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U netops -d netops"
+          --health-interval 5s --health-timeout 3s --health-retries 15
+    env:
+      NETOPS_DB_PASSWORD: disposable-ci-postgres
+      NETOPS_OPERATOR_PASSWORD: disposable-ci-operator-only
+      NETOPS_VIEWER_PASSWORD: disposable-ci-viewer-only
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - run: mvn -B verify
+      - run: node --check src/main/resources/static/app.js
+      - run: docker compose config --quiet
+      - run: docker build -t netops-desk:ci .
