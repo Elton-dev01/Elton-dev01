@@ -28,13 +28,13 @@ class SecurityConfig {
     @Bean
     SecurityFilterChain security(HttpSecurity http) throws Exception {
         return http.authorizeHttpRequests(auth -> auth
-                .requestMatchers("/actuator/health", "/error").permitAll()
+                .requestMatchers("/actuator/health", "/error", "/login.html", "/login.js", "/style.css", "/api/csrf").permitAll()
                 .requestMatchers("/actuator/**").hasRole("OPERATOR")
                 .requestMatchers(HttpMethod.POST, "/api/incidents/**").hasRole("OPERATOR")
                 .requestMatchers(HttpMethod.PATCH, "/api/incidents/**").hasRole("OPERATOR")
                 .anyRequest().authenticated())
-            .formLogin(form -> form.defaultSuccessUrl("/", true))
-            .logout(logout -> logout.logoutSuccessUrl("/login?logout"))
+            .formLogin(form -> form.loginPage("/login.html").loginProcessingUrl("/login").failureUrl("/login.html?error").defaultSuccessUrl("/", true).permitAll())
+            .logout(logout -> logout.logoutSuccessUrl("/login.html?logout"))
             .headers(headers -> headers.contentSecurityPolicy(policy -> policy.policyDirectives(
                 "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'")))
             .build();

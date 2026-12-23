@@ -8,7 +8,7 @@ async function api(path,method="GET",body){
  const headers={Accept:"application/json"};
  if(body){headers["Content-Type"]="application/json";headers[session.csrfHeader]=session.csrfToken;}
  const response=await fetch("/api"+path,{method,headers,body:body?JSON.stringify(body):undefined});
- if(response.redirected){location.href="/login";throw Error("Sessão encerrada");}
+ if(response.redirected){location.href="/login.html";throw Error("Sessão encerrada");}
  if(!response.ok){
   const reasons={400:"Revise os campos",403:"Ação não autorizada",404:"Incidente inexistente",409:"Conflito: recarregue o incidente antes de tentar novamente"};
   throw Error(reasons[response.status]||"Não foi possível concluir a operação");

@@ -18,6 +18,8 @@ class IncidentController {
     private final IncidentService service;
     IncidentController(IncidentService service) { this.service=service; }
 
+    @GetMapping("/csrf")
+    Map<String,String> csrf(CsrfToken token) { return Map.of("parameter",token.getParameterName(),"token",token.getToken()); }
     @GetMapping("/session")
     Map<String,Object> session(Authentication auth, CsrfToken csrf) {
         return Map.of("username", auth.getName(), "operator", auth.getAuthorities().stream()
