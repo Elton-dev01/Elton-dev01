@@ -1,6 +1,6 @@
 # Elton Santos
 
-**Backend & Full Stack Developer em formação | Arquitetura e infraestrutura**
+**Desenvolvedor Backend Júnior em formação | Full Stack · Redes e infraestrutura**
 
 Estudante de Análise e Desenvolvimento de Sistemas no IFPE (Campus Paulista), com formação técnica e experiência profissional em Telecomunicações. Meu foco é desenvolver e integrar APIs, bancos de dados e aplicações web, com atenção à arquitetura, segurança, operação e observabilidade.
 
@@ -51,7 +51,7 @@ As prévias vêm da gravação existente do TEIA e dos resultados medidos no lab
 - **TEIA:** estudo de caso sobre completude das respostas de RAG, consulta estruturada das ofertas e diagnóstico de latência da fila e do modelo. Ensaio local com três usuários virtuais e 18 verificações bem-sucedidas; não é uma medição de capacidade em produção.
 - **CDN Demo:** [pipeline de integração aprovado](https://github.com/Elton-dev01/cdn-demo/actions/runs/51408575435): nove requisições HTTP 200 e seis validações MISS/HIT; medianas de TTFB registradas em um laboratório controlado, sem extrapolação para produção.
 
-- **Julius Finance:** [build Java 21 aprovado](https://github.com/Elton-dev01/Projeto-LPOO/actions/runs/51410485542), com verificação de empacotamento dos recursos gráficos; não houve teste funcional da interface.
+- **Julius Finance:** [evolução assistida por IA integrada à main](https://github.com/Elton-dev01/Projeto-LPOO/pull/1): autenticação local revisada, hashing de senhas, isolamento de operações e banco SQLite descartável. [Sete testes aprovados](https://github.com/Elton-dev01/Projeto-LPOO/actions/runs/51428891570) e [build pós-merge aprovado](https://github.com/Elton-dev01/Projeto-LPOO/actions/runs/51429289606). Sem validação ponta a ponta da interface ou SMTP real.
 - **Omar 404:** [evolução em revisão](https://github.com/Elton-dev01/omar-404/pull/1) com assistência de IA; [pipeline aprovado](https://github.com/Elton-dev01/omar-404/actions/runs/51409213858) com três testes unitários, cinco integrações de eventos e build do frontend, ainda sem merge ou deploy.
 
 ## Da rede à aplicação
