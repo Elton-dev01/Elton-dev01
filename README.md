@@ -6,7 +6,7 @@ Estudante de Análise e Desenvolvimento de Sistemas no IFPE (Campus Paulista), c
 
 **Em busca de estágio ou oportunidade júnior** · Recife, PE, Brasil · [LinkedIn](https://www.linkedin.com/in/elton-santos-76a287270/)
 
-*Open to internships and junior Backend / Full Stack opportunities. I combine software development with networking and infrastructure experience.*
+[Read in English](README.en.md)
 
 ## Stack tecnológica
 
