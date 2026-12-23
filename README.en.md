@@ -1,6 +1,6 @@
 # Elton Santos
 
-**Aspiring Backend & Full Stack Developer | Software architecture and infrastructure**
+**Aspiring Junior Backend Developer | Full Stack · Networking and infrastructure**
 
 I am pursuing a degree in Systems Analysis and Development at IFPE (Paulista Campus), with technical training and professional experience in telecommunications. I focus on building and integrating APIs, databases and web applications, with an interest in reliability, security and observability.
 
@@ -41,7 +41,7 @@ The previews show a frame from the existing TEIA recording and measured results 
 - **TEIA:** addressed incomplete RAG results for structured queries; instrumented queue and inference latency. A documented local test with three virtual users passed all 18 checks (not a production capacity benchmark).
 - **CDN:** [passing integration pipeline](https://github.com/Elton-dev01/cdn-demo/actions/runs/51408575435): nine HTTP 200 requests and six validated MISS/HIT responses; median TTFB measured in a controlled lab, not a production benchmark.
 
-- **Julius Finance:** [passing Java 21 build](https://github.com/Elton-dev01/Projeto-LPOO/actions/runs/51410485542) verified compiled classes and packaged graphical resources; GUI behavior was not tested.
+- **Julius Finance:** [AI-assisted maintenance merged into main](https://github.com/Elton-dev01/Projeto-LPOO/pull/1): reviewed local authentication, password hashing, scoped operations and disposable SQLite setup. [Seven passing tests](https://github.com/Elton-dev01/Projeto-LPOO/actions/runs/51428891570) and [passing post-merge build](https://github.com/Elton-dev01/Projeto-LPOO/actions/runs/51429289606). End-to-end GUI and real SMTP were not tested.
 - **Omar 404:** [AI-assisted improvement under review](https://github.com/Elton-dev01/omar-404/pull/1); [passing regression pipeline](https://github.com/Elton-dev01/omar-404/actions/runs/51409213858) with three unit tests, five event integration tests and a frontend build; not merged or deployed.
 
 ## Contact
