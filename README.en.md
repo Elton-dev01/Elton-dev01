@@ -16,7 +16,7 @@ I am pursuing a degree in Systems Analysis and Development at IFPE (Paulista Cam
 
 ## Study project in development
 
-[**NetOps Desk — network incident management**](https://github.com/Elton-dev01/netops-desk): an AI-assisted study prototype connecting telecommunications and Java backend engineering. REST API, PostgreSQL, Spring Security, audit timeline, optimistic concurrency control, JavaScript dashboard and Docker. [Passing CI on original branch](https://github.com/Elton-dev01/Elton-dev01/actions/runs/51432556102): seven PostgreSQL integration tests, Docker build and Chromium smoke test covering login, incident creation, status transition, audit history and viewer permissions. Actual screenshot available in the workflow artifacts. Now in a standalone repository with [its own CI pipeline](https://github.com/Elton-dev01/netops-desk/actions/workflows/netops-ci.yml), not deployed to production.
+[**NetOps Desk — network incident management**](https://github.com/Elton-dev01/netops-desk): an AI-assisted study prototype connecting telecommunications and Java backend engineering. REST API, PostgreSQL, Spring Security, audit timeline, optimistic concurrency control, JavaScript dashboard and Docker. [Passing CI](https://github.com/Elton-dev01/netops-desk/actions/runs/51518212161): seven PostgreSQL integration tests, Docker build and Chromium smoke test covering login, incident creation, status transition, audit history and viewer permissions. Actual screenshot available in the workflow artifacts. Now in a standalone repository with [its own CI pipeline](https://github.com/Elton-dev01/netops-desk/actions/workflows/netops-ci.yml), not deployed to production.
 
 ## Selected projects
 
